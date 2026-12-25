@@ -1,5 +1,7 @@
 # Minecraft 掛機小工具 (mc-macro)
 
+繁體中文 | [English](README.en.md)
+
 Windows 上的 Minecraft 重複操作與錄製回放工具,附圖形介面。
 
 ## 功能
