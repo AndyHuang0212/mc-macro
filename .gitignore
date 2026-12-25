@@ -1,0 +1,23 @@
+# 個人設定(程式關閉時自動產生)
+mc_macro_config.json
+
+# 使用者自己錄製的巨集
+*.macro.json
+
+# 金鑰與敏感資料
+.env
+.env.*
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# 系統與編輯器
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
