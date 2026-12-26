@@ -20,6 +20,14 @@ Windows 上的 Minecraft 重複操作與錄製回放工具,附圖形介面。
 
 ## 安裝與執行
 
+### 下載執行檔
+
+到 [Releases](https://github.com/AndyHuang0212/mc-macro/releases/latest) 下載 `McMacro.exe`,點兩下即可使用,不需要安裝 Python。設定會存在 exe 旁邊的 `mc_macro_config.json`,請放在可以寫入的資料夾。
+
+> 這個 exe 沒有程式碼簽章,又會模擬鍵盤和滑鼠,防毒軟體或 Windows SmartScreen 可能示警。SmartScreen 出現時按「其他資訊」→「仍要執行」;如果不放心,請改用下面的原始碼方式執行。
+
+### 從原始碼執行
+
 需求:Windows、Python 3.9 以上。
 
 ```bat
@@ -32,6 +40,14 @@ start.bat
 py -m pip install -r requirements.txt
 py mc_macro.py
 ```
+
+### 自行編譯執行檔
+
+```powershell
+powershell -ExecutionPolicy Bypass -File build.ps1
+```
+
+結果在 `dist\McMacro.exe`。
 
 ## 背景模式使用方式
 

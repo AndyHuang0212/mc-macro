@@ -10,6 +10,11 @@ mc_macro_config.json
 *.key
 *.pem
 
+# 編譯產物
+build/
+dist/
+*.spec
+
 # Python
 __pycache__/
 *.pyc

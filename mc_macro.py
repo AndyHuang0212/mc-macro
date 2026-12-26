@@ -19,6 +19,7 @@ import json
 import os
 import queue
 import random
+import sys
 import threading
 import time
 import tkinter as tk
@@ -514,7 +515,9 @@ DEFAULT_ROWS = [
     ("自訂 1", "", MODE_CLICK, 50, 1000),
     ("自訂 2", "", MODE_CLICK, 50, 1000),
 ]
-CONFIG_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "mc_macro_config.json")
+# 打包成 exe 後 __file__ 在暫存資料夾,設定檔要放在 exe 旁邊
+APP_PATH = sys.executable if getattr(sys, "frozen", False) else os.path.abspath(__file__)
+CONFIG_PATH = os.path.join(os.path.dirname(APP_PATH), "mc_macro_config.json")
 MOUSE_BTN_MAP = {mouse.Button.left: "mouse_left", mouse.Button.right: "mouse_right",
                  mouse.Button.middle: "mouse_middle"}
 

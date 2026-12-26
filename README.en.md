@@ -22,6 +22,14 @@ A Windows tool with a graphical interface for repeating actions and recording / 
 
 ## Installation and Usage
 
+### Download the executable
+
+Download `McMacro.exe` from [Releases](https://github.com/AndyHuang0212/mc-macro/releases/latest) and double-click it. Python is not required. Settings are saved in `mc_macro_config.json` next to the exe, so keep it in a folder you can write to.
+
+> The exe is not code-signed and it simulates keyboard and mouse input, so antivirus software or Windows SmartScreen may warn about it. On the SmartScreen prompt, choose "More info" → "Run anyway". If you would rather not, run from source as described below.
+
+### Run from source
+
 Requirements: Windows, Python 3.9 or later.
 
 ```bat
@@ -34,6 +42,14 @@ Or manually:
 py -m pip install -r requirements.txt
 py mc_macro.py
 ```
+
+### Build the executable
+
+```powershell
+powershell -ExecutionPolicy Bypass -File build.ps1
+```
+
+The result is `dist\McMacro.exe`.
 
 ## Using Background Mode
 
