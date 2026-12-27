@@ -7,8 +7,19 @@ mc_macro_config.json
 # 金鑰與敏感資料
 .env
 .env.*
+*.env
 *.key
+*.ppk
 *.pem
+*.jks
+*.keystore
+*.conf
+signing.properties
+id_rsa*
+id_ed25519*
+id_ecdsa*
+client_secret*.json
+secret*.txt
 
 # 編譯產物
 build/
