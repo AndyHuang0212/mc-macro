@@ -9,8 +9,8 @@ A Windows tool with a graphical interface for repeating actions and recording / 
 ## Features
 
 - **Repeated actions**: left click, right click, sneak, jump, move forward, and custom keys. Each can be set to repeated presses or a continuous hold, with configurable hold time, interval, random jitter, and run duration.
-- **Record / replay**: records keyboard, mouse button, and scroll wheel input over a period of time for repeated replay. Supports repeat count, interval between rounds, and speed multiplier, and can save to / load from `.json`.
-- **Background mode**: sends input directly to the selected Minecraft window. The game doesn't need to be in the foreground, so you can do other things at the same time.
+- **Record / replay**: records keyboard, mouse button, and scroll wheel input for repeated replay, with configurable repeat count, interval between rounds, and speed. Recordings can be saved to / loaded from `.json`.
+- **Background mode**: sends input directly to the selected Minecraft window. The game doesn't need to be in the foreground.
 - **Global hotkeys**:
 
 | Hotkey | Function |
@@ -26,17 +26,11 @@ A Windows tool with a graphical interface for repeating actions and recording / 
 
 Download `McMacro.exe` from [Releases](https://github.com/AndyHuang0212/mc-macro/releases/latest) and double-click it. Python is not required. Settings are saved in `mc_macro_config.json` next to the exe, so keep it in a folder you can write to.
 
-> The exe is not code-signed and it simulates keyboard and mouse input, so antivirus software or Windows SmartScreen may warn about it. On the SmartScreen prompt, choose "More info" → "Run anyway". If you would rather not, run from source as described below.
+> The exe is not code-signed and it simulates keyboard and mouse input, so antivirus software or Windows SmartScreen may warn about it. On the SmartScreen prompt, choose "More info" → "Run anyway", or run from source instead.
 
 ### Run from source
 
-Requirements: Windows, Python 3.9 or later.
-
-```bat
-start.bat
-```
-
-Or manually:
+Requires Windows and Python 3.9 or later. Run `start.bat`, or manually:
 
 ```bat
 py -m pip install -r requirements.txt
@@ -58,7 +52,7 @@ The result is `dist\McMacro.exe`.
 3. Under Output method (輸出方式) at the bottom of the interface, choose Background (背景) and select the Minecraft window.
 4. Press start or use a hotkey, then switch away and do other things.
 
-Background mode uses `PostMessage` to send messages to the window. Whether it works depends on the game version and launcher, and may vary between environments. Foreground mode uses `SendInput`.
+Background mode uses `PostMessage`; whether it works depends on the game version and launcher. Foreground mode uses `SendInput`.
 
 ## Limitations
 
